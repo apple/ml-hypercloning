@@ -5,13 +5,14 @@
 
 from hf_olmo.configuration_olmo import OLMoConfig
 from transformers import (Gemma2Config, GemmaConfig, GPTNeoXConfig,
-                          LlamaConfig, OPTConfig)
+                          LlamaConfig, OPTConfig, Qwen3Config)
 
 from hypercloning.gemma_cloning import clone_gemma, clone_gemma2
 from hypercloning.llama_cloning import clone_llama
 from hypercloning.olmo_cloning import clone_olmo
 from hypercloning.opt_cloning import clone_opt
 from hypercloning.pythia_cloning import clone_pythia
+from hypercloning.qwen3_cloning import clone_qwen3
 
 REGISTERED_CLONING_FUNCTIONS = {
     "LlamaConfig": clone_llama,
@@ -20,6 +21,7 @@ REGISTERED_CLONING_FUNCTIONS = {
     "OPTConfig": clone_opt,
     "OLMoConfig": clone_olmo,
     "GPTNeoXConfig": clone_pythia,
+    "Qwen3Config": clone_qwen3,
 }
 
 

@@ -19,6 +19,7 @@ example_models = [
     "google/gemma-2b",
     "EleutherAI/pythia-410m-deduped",
     "facebook/opt-350m",
+    "Qwen/Qwen3-0.6B",
 ]
 
 
